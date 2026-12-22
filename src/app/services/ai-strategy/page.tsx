@@ -46,11 +46,11 @@ const capabilities = [
 ];
 
 const outcomes = [
-  { metric: "$70M+", label: "Organizational Savings Delivered" },
+  { metric: "$12M", label: "Organizational Savings Delivered" },
   { metric: "35%", label: "Reduction in AI Inference Costs" },
   { metric: "40%", label: "Faster Development Velocity" },
-  { metric: "250+", label: "Production Models Managed" },
-  { metric: "20+", label: "GenAI Products in Production" },
+  { metric: "100", label: "Production Models Managed" },
+  { metric: "9", label: "GenAI Products in Production" },
   { metric: "Zero", label: "Regulatory Findings" },
 ];
 
