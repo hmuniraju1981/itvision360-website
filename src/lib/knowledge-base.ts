@@ -77,7 +77,7 @@ export const knowledgeBase: KnowledgeChunk[] = [
   {
     id: "ai-outcomes",
     category: "AI",
-    content: `AI Strategy outcomes delivered by ITVision360: $70M+ organizational savings delivered; 35% reduction in AI inference costs; 40% faster development velocity; 250+ production models managed; 20+ GenAI products in production; Zero regulatory findings. Our AI delivery approach: 01 Discovery & Strategy, 02 Architecture & Design, 03 Build & Validate, 04 Deploy & Scale, 05 Govern & Evolve.`,
+    content: `AI Strategy outcomes delivered by ITVision360: $12M organizational savings delivered; 35% reduction in AI inference costs; 40% faster development velocity; 100 production models managed; 9 GenAI products in production; Zero regulatory findings. Our AI delivery approach: 01 Discovery & Strategy, 02 Architecture & Design, 03 Build & Validate, 04 Deploy & Scale, 05 Govern & Evolve.`,
   },
   // Technology Expertise
   {
