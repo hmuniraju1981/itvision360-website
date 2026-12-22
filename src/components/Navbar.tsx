@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Menu, X, ChevronDown } from "lucide-react";
+import ThemeToggle from "./ThemeToggle";
 
 const services = [
   { name: "Industrial Automation", href: "/services/industrial-automation" },
@@ -73,7 +74,8 @@ export default function Navbar() {
         </div>
 
         {/* CTA */}
-        <div className="hidden lg:block">
+        <div className="hidden lg:flex items-center gap-4">
+          <ThemeToggle />
           <Link
             href="/contact"
             className="px-6 py-2.5 bg-gradient-to-r from-primary-600 to-accent-600 rounded-full text-sm font-medium hover:from-primary-500 hover:to-accent-500 transition-all shadow-lg shadow-primary-500/20"
@@ -83,12 +85,15 @@ export default function Navbar() {
         </div>
 
         {/* Mobile Toggle */}
-        <button
-          className="lg:hidden text-gray-300"
-          onClick={() => setMobileOpen(!mobileOpen)}
-        >
-          {mobileOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
+        <div className="lg:hidden flex items-center gap-3">
+          <ThemeToggle />
+          <button
+            className="text-gray-300"
+            onClick={() => setMobileOpen(!mobileOpen)}
+          >
+            {mobileOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Menu */}
