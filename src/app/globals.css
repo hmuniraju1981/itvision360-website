@@ -50,7 +50,7 @@ html.light .text-slate-100 { color: #0f172a; }
 html.light .text-gray-200 { color: #1e293b; }
 html.light .text-gray-300 { color: #334155; }
 html.light .text-gray-400 { color: #475569; }
-html.light .text-gray-500 { color: #64748b; }
+html.light .text-gray-500 { color: #55677f; }
 html.light .text-gray-600 { color: #64748b; }
 html.light .hover\:text-white:hover { color: #0f172a; }
 html.light .placeholder-gray-500::placeholder,
@@ -86,36 +86,50 @@ html.light .border-white\/20 { border-color: rgb(15 23 42 / 0.15); }
 html.light .border-white\/\[0\.06\] { border-color: rgb(15 23 42 / 0.08); }
 html.light .border-white\/\[0\.08\] { border-color: rgb(15 23 42 / 0.1); }
 
-/* Image overlays — wash to light so text stays readable */
+/* Image overlays — light veil, but keep background imagery evident */
 html.light .from-transparent {
-  --tw-gradient-from: rgb(248 250 252 / 0.8) var(--tw-gradient-from-position);
+  --tw-gradient-from: rgb(248 250 252 / 0.3) var(--tw-gradient-from-position);
   --tw-gradient-to: rgb(248 250 252 / 0) var(--tw-gradient-to-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
 }
 html.light .from-dark-950\/30 {
-  --tw-gradient-from: rgb(248 250 252 / 0.75) var(--tw-gradient-from-position);
+  --tw-gradient-from: rgb(248 250 252 / 0.45) var(--tw-gradient-from-position);
   --tw-gradient-to: rgb(248 250 252 / 0) var(--tw-gradient-to-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
 }
 html.light .from-dark-950\/40 {
-  --tw-gradient-from: rgb(248 250 252 / 0.8) var(--tw-gradient-from-position);
+  --tw-gradient-from: rgb(248 250 252 / 0.5) var(--tw-gradient-from-position);
   --tw-gradient-to: rgb(248 250 252 / 0) var(--tw-gradient-to-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
 }
 html.light .via-dark-950\/20 {
-  --tw-gradient-via: rgb(248 250 252 / 0.55) var(--tw-gradient-via-position);
+  --tw-gradient-via: rgb(248 250 252 / 0.45) var(--tw-gradient-via-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-via), var(--tw-gradient-to);
 }
 html.light .via-dark-950\/50 {
-  --tw-gradient-via: rgb(248 250 252 / 0.85) var(--tw-gradient-via-position);
+  --tw-gradient-via: rgb(248 250 252 / 0.6) var(--tw-gradient-via-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-via), var(--tw-gradient-to);
 }
 html.light .via-dark-950\/60 {
-  --tw-gradient-via: rgb(248 250 252 / 0.9) var(--tw-gradient-via-position);
+  --tw-gradient-via: rgb(248 250 252 / 0.65) var(--tw-gradient-via-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-via), var(--tw-gradient-to);
 }
 html.light .to-dark-950 {
   --tw-gradient-to: #f8fafc var(--tw-gradient-to-position);
+}
+
+/* Restore background image strength — they're only used behind veils */
+html.light .opacity-70 { opacity: 0.9; }
+html.light .opacity-80 { opacity: 0.95; }
+
+/* Light halo behind hero text so it stays readable over visible imagery */
+html.light .drop-shadow-lg {
+  --tw-drop-shadow: drop-shadow(0 0 14px rgb(255 255 255 / 0.7)) drop-shadow(0 2px 6px rgb(255 255 255 / 0.4));
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+html.light .drop-shadow-md {
+  --tw-drop-shadow: drop-shadow(0 0 10px rgb(255 255 255 / 0.6)) drop-shadow(0 1px 4px rgb(255 255 255 / 0.35));
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
 
 /* Shadows */
